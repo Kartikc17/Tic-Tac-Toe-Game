@@ -1,0 +1,59 @@
+/* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container holding the game */
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Grid container */
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Each row inside the grid */
+.row {
+    display: flex;
+    gap: 5px;
+}
+
+/* Each cell */
+.col {
+    height: 80px;
+    width: 80px;
+    border: 2px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-weight: bold;
+    color: #333;
+    background-color: #f5f5f5;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Hover effect */
+.col:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
